@@ -1,11 +1,11 @@
 {
   "pages": {
     "EC_CBAM_PAGE": "6de0f28def58362f0557483af65b033677470caa826f4669cc1e6682304eee7f",
-    "EC_STEEL_NEWS": "6eb84aa763be701aa13ab5785f28d09c08886c3902ac827b9e91e258d7c28967",
+    "EC_STEEL_NEWS": "64d47845df793cd855e260f738b69fa599f6e937e7eb77e0253f8cbb0377ed1d",
     "EU_EUDR_PAGE": "3f856c89c795f9bae6e46019fa210aa793a193787009e771728eab06c64823e8",
     "EU_DUAL_USE_PAGE": "baa1eaff7603cd8309ddaa9240a6c373e5fcb867c999705cd19f9b0a306fc296"
   },
-  "fedreg_since": "2026-12-05",
+  "fedreg_since": "2026-12-06",
   "hts_rates": {
     "2523.29": [
       "2523.29.00.00=Free"
@@ -33,6 +33,6 @@
       "6907.21.90=8.5%"
     ]
   },
-  "last_run": "2026-12-05T13:54:19+00:00",
+  "last_run": "2026-12-06T14:03:12+00:00",
   "last_errors": []
 }
