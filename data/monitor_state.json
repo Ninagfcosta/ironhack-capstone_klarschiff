@@ -1,11 +1,11 @@
 {
   "pages": {
-    "EC_CBAM_PAGE": "6de0f28def58362f0557483af65b033677470caa826f4669cc1e6682304eee7f",
-    "EC_STEEL_NEWS": "6eb84aa763be701aa13ab5785f28d09c08886c3902ac827b9e91e258d7c28967",
-    "EU_EUDR_PAGE": "7f871624221e52d4b08d8625c29696100e04b1a331b23ff4fec50a73c271dc28",
+    "EC_CBAM_PAGE": "ee773db0367033a01b4fa51e67c4703cb6e39f1a45848ecc722b5d29b9242d37",
+    "EC_STEEL_NEWS": "96084b3b82bacafb653e1f6e2f7940b99d79c08c551eb8322231723d2690ef8b",
+    "EU_EUDR_PAGE": "fa42f14a38f23a488c027fa8a69fd771d3c16cc7582f80307cf81c10bfbb461a",
     "EU_DUAL_USE_PAGE": "baa1eaff7603cd8309ddaa9240a6c373e5fcb867c999705cd19f9b0a306fc296"
   },
-  "fedreg_since": "2026-12-09",
+  "fedreg_since": "2026-12-10",
   "hts_rates": {
     "2523.29": [
       "2523.29.00.00=Free"
@@ -33,8 +33,6 @@
       "6907.21.90=8.5%"
     ]
   },
-  "last_run": "2026-12-09T18:34:05+00:00",
-  "last_errors": [
-    "EU_DUAL_USE_PAGE: HTTPError: 429 Client Error: Too Many Requests for url: https://policy.trade.ec.europa.eu/help-exporters-and-importers/exporting-dual-use-items_en"
-  ]
+  "last_run": "2026-12-10T20:24:39+00:00",
+  "last_errors": []
 }
