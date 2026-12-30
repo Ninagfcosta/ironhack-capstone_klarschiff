@@ -2912,5 +2912,46 @@
     ],
     "detail": "Content changed since the last check. A person must read it.",
     "status": "open"
+  },
+  {
+    "id": "1f1ead4177",
+    "created": "2026-12-30T12:24:23+00:00",
+    "source": "EU official page",
+    "title": "Official page changed: EC_STEEL_NEWS (2026-12-30)",
+    "url": "https://trade.ec.europa.eu/access-to-markets/en/news/new-eu-safeguards-steel-imports-third-countries",
+    "affects_hs_prefixes": [
+      "72",
+      "7306"
+    ],
+    "detail": "Content changed since the last check. A person must read it.",
+    "status": "open"
+  },
+  {
+    "id": "cc1dff66a2",
+    "created": "2026-12-30T12:24:24+00:00",
+    "source": "US Federal Register",
+    "title": "2026-12-29: Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+    "affects_hs_prefixes": [
+      "72",
+      "73",
+      "76"
+    ],
+    "detail": "Since 2021, the Department of Labor (Department) has not provided generally-applicable regulations addressing joint employer status under the Fair Labor Standards Act (FLSA or Act). In this final rule, the Department advises how to determine joint employer status under the FLSA and codifies these regulations in Part 791 of Title 29, where its joint employer regulations were located prior to 2021. ",
+    "status": "open"
+  },
+  {
+    "id": "723f8e4847",
+    "created": "2026-12-30T12:24:24+00:00",
+    "source": "US Federal Register",
+    "title": "2026-12-29: Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
+    "affects_hs_prefixes": [
+      "72",
+      "73",
+      "76"
+    ],
+    "detail": "The U.S. Environmental Protection Agency (EPA) is amending certain compliance provisions and test procedures related to model year (MY) 2027 and later heavy-duty highway engines. These amendments include changes to the regulatory useful life periods and the emission- related warranty periods as well as clarifications and corrections for certain regulatory compliance provisions, including provision",
+    "status": "open"
   }
 ]
