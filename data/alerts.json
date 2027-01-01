@@ -2953,5 +2953,18 @@
     ],
     "detail": "The U.S. Environmental Protection Agency (EPA) is amending certain compliance provisions and test procedures related to model year (MY) 2027 and later heavy-duty highway engines. These amendments include changes to the regulatory useful life periods and the emission- related warranty periods as well as clarifications and corrections for certain regulatory compliance provisions, including provision",
     "status": "open"
+  },
+  {
+    "id": "29fb047532",
+    "created": "2027-01-01T13:17:21+00:00",
+    "source": "EU official page",
+    "title": "Official page changed: EC_STEEL_NEWS (2027-01-01)",
+    "url": "https://trade.ec.europa.eu/access-to-markets/en/news/new-eu-safeguards-steel-imports-third-countries",
+    "affects_hs_prefixes": [
+      "72",
+      "7306"
+    ],
+    "detail": "Content changed since the last check. A person must read it.",
+    "status": "open"
   }
 ]
